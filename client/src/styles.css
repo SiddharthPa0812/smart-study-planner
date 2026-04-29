@@ -1,0 +1,335 @@
+:root {
+  --bg: #f4efe6;
+  --panel: #fffaf2;
+  --ink: #1b1f1a;
+  --muted: #6d6c67;
+  --line: #dccfbc;
+  --accent: #cc6c42;
+  --accent-2: #2c4c3a;
+  --danger: #9f2e2e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse at top left, #ffe5cc 0, transparent 45%),
+    radial-gradient(ellipse at top right, #dff2e4 0, transparent 40%),
+    var(--bg);
+}
+
+.authPage {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+
+.authCard {
+  width: min(560px, 94vw);
+  padding: 28px;
+  background: linear-gradient(150deg, #fffaf1, #ffeeda);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  box-shadow: 0 18px 40px rgba(25, 25, 20, 0.08);
+}
+
+.authCard h1 {
+  margin: 8px 0;
+  font-family: "DM Serif Display", serif;
+  font-size: clamp(2rem, 5vw, 2.9rem);
+}
+
+.authCard form {
+  display: grid;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.authError {
+  color: #a12f2f;
+  margin-top: 10px;
+}
+
+.page {
+  width: min(1180px, 94vw);
+  margin: 24px auto 56px;
+  display: grid;
+  gap: 16px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #fff8ef, #f2e2cf);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 22px;
+}
+
+.heroTop {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.hero h1 {
+  margin: 8px 0;
+  font-family: "DM Serif Display", serif;
+  font-size: clamp(2rem, 4.8vw, 3.2rem);
+}
+
+.tag {
+  margin: 0;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #ad6041;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.userBadge {
+  text-align: right;
+  background: #f7ede0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 10px 12px;
+  min-width: 180px;
+}
+
+.userBadge span {
+  display: block;
+  font-weight: 700;
+}
+
+.tabs {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tab {
+  width: auto;
+  text-transform: capitalize;
+  background: #efe2d3;
+  color: #3b342d;
+  border: 1px solid transparent;
+  padding: 8px 14px;
+}
+
+.tab.active {
+  background: var(--accent-2);
+  color: #fff;
+}
+
+.grid {
+  display: grid;
+  gap: 14px;
+}
+
+.stats {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.forms {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.twoCol {
+  grid-template-columns: 1fr 1fr;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 16px;
+}
+
+.automationStrip {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: center;
+  gap: 10px;
+  background: linear-gradient(140deg, #fff8ef, #ecf7ef);
+}
+
+.success {
+  border-color: #5f9a76;
+  color: #214c31;
+  background: #e8f6ea;
+}
+
+.card h2 {
+  margin: 6px 0 0;
+  font-size: 2rem;
+}
+
+input,
+select,
+textarea,
+button {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  padding: 10px 12px;
+  font: inherit;
+}
+
+button {
+  background: var(--accent);
+  color: white;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.textButton {
+  background: transparent;
+  color: var(--accent-2);
+  border: none;
+  text-decoration: underline;
+  padding: 6px 0;
+}
+
+.danger {
+  background: var(--danger);
+}
+
+.error {
+  border-color: #b04b34;
+  color: #7e2f1e;
+  background: #ffe6dd;
+}
+
+.optionalDetails {
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  padding: 10px;
+  background: #fff;
+}
+
+.optionalDetails summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.detailsGrid {
+  margin-top: 10px;
+  display: grid;
+  gap: 8px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.listItem {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.listItem p {
+  margin: 4px 0 0;
+  color: #514f48;
+}
+
+.compact {
+  align-items: center;
+}
+
+.rowButtons {
+  display: flex;
+  gap: 8px;
+  min-width: 200px;
+}
+
+.planHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 12px;
+}
+
+.planHeader input {
+  margin-top: 4px;
+  width: 100px;
+}
+
+.planGrid {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.dayCard {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px;
+  background: #fff;
+}
+
+.dayCard h4 {
+  margin: 0;
+}
+
+.dayCard h4 span {
+  display: block;
+  font-size: 0.84rem;
+  color: #6b6a62;
+}
+
+.hours {
+  font-weight: 700;
+  color: #6f3b24;
+}
+
+.chip {
+  background: #ffe8d3;
+  border-radius: 999px;
+  padding: 6px 10px;
+  font-size: 0.84rem;
+  margin: 8px 0 0;
+}
+
+@media (max-width: 900px) {
+  .heroTop {
+    flex-direction: column;
+  }
+
+  .userBadge {
+    width: 100%;
+    text-align: left;
+  }
+
+  .twoCol {
+    grid-template-columns: 1fr;
+  }
+
+  .rowButtons {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .automationStrip {
+    grid-template-columns: 1fr;
+  }
+}
