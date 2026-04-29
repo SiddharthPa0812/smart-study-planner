@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Study Planner
 
 Full-stack Smart Study Planner with:
@@ -80,3 +81,7 @@ docker compose down
 ## Minimum Input Mode
 - Task create karte time sirf `title + subject` bhi do, baaki fields auto-fill ho jayengi.
 - Session me quick button se direct 45-min session add kar sakte ho.
+=======
+# smart-study-planner
+Smart Study Planner is a productivity-focused web application that allows students to schedule study sessions, set goals, track progress, and improve time management using an intuitive interface.
+>>>>>>> fb4f455b2abcae90fcc29b04d237e1039d210b8d
